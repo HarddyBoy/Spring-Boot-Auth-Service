@@ -22,7 +22,7 @@ It supports **user registration**, **login**, **role-based access control**, and
 - **Spring Security 6**
 - **JWT (io.jsonwebtoken JJWT)**
 - **Hibernate & JPA**
-- **MySQL**
+- **PostgreSQL**
 - **Maven**
 
 ---
